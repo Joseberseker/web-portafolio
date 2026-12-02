@@ -1,5 +1,11 @@
-import grabadorIaImg from "../assets/grabador-ia-biblioteca.png";
+import grabadorTranscripcionImg from "../assets/grabador-ia-transcripcion.webp";
+import grabadorConfiguracionImg from "../assets/grabador-ia-configuracion.jpg";
+import grabadorGrabandoImg from "../assets/grabador-ia-grabando.jpg";
+import grabadorFinalizadoImg from "../assets/grabador-ia-finalizado.png";
 import ragFaqTelegramImg from "../assets/rag-faq-telegram-widget.png";
+import ragEnviosImg from "../assets/rag-faq-telegram-envios.webp";
+import ragDevolucionesImg from "../assets/rag-faq-telegram-devoluciones.webp";
+import ragRetrasoImg from "../assets/rag-faq-telegram-retraso.webp";
 import asistenteWaRegistroImg from "../assets/asistente-whatsapp-registro.webp";
 import asistenteWaRecordatorioImg from "../assets/asistente-whatsapp-recordatorio.webp";
 import asistenteWaDashboardImg from "../assets/asistente-whatsapp-dashboard.png";
@@ -112,7 +118,8 @@ export const projects = [
     desc: "Extensión de Chrome que graba pantalla, pestaña o ventana, convierte a MP4 en el propio equipo y transcribe el audio con Whisper local: sin backend ni subida de vídeo.",
     accent: "#2dd4bf",
     icon: "bx bx-camera-movie",
-    image: grabadorIaImg,
+    image: grabadorTranscripcionImg,
+    images: [grabadorTranscripcionImg, grabadorConfiguracionImg, grabadorGrabandoImg, grabadorFinalizadoImg],
     link: "https://github.com/Joseberseker/grabador-ia",
   },
   {
@@ -124,7 +131,8 @@ export const projects = [
     desc: "Asistente de soporte 100% local (Ollama + Chroma, sin APIs pagas) para un e-commerce: responde por Telegram y por un widget de chat embebible, siempre citando la fuente y con guardrail anti-alucinación.",
     accent: "#2dd4bf",
     icon: "bx bxl-telegram",
-    image: ragFaqTelegramImg,
+    image: ragEnviosImg,
+    images: [ragEnviosImg, ragDevolucionesImg, ragRetrasoImg, ragFaqTelegramImg],
     link: "https://github.com/Joseberseker/rag-faq-telegram",
   },
 ];
