@@ -1,5 +1,7 @@
 import grabadorIaImg from "../assets/grabador-ia-biblioteca.png";
 import ragFaqTelegramImg from "../assets/rag-faq-telegram-widget.png";
+import asistenteWaChatImg from "../assets/asistente-whatsapp-recordatorios.jpeg";
+import asistenteWaDashboardImg from "../assets/asistente-whatsapp-dashboard.png";
 import hcInicioImg from "../assets/autollenado-hc-1-inicio.png";
 import hcComoFuncionaImg from "../assets/autollenado-hc-2-como-funciona.png";
 import hcPrivacidadImg from "../assets/autollenado-hc-3-privacidad.png";
@@ -18,7 +20,7 @@ export const profile = {
   phone: "+57 300 423 7458",
   stats: [
     { value: "1+", label: "Años con IA aplicada" },
-    { value: "3", label: "Proyectos publicados" },
+    { value: "4", label: "Proyectos publicados" },
     { value: "Telegram", label: "Canal inicial" },
   ],
   links: {
@@ -86,6 +88,19 @@ export const projects = [
     images: [hcInicioImg, hcComoFuncionaImg, hcPrivacidadImg, hcOtrosSistemasImg],
     link: "https://hc-autofill.netlify.app",
     linkLabel: "Ver sitio",
+  },
+  {
+    id: 3,
+    category: "personal",
+    name: "Asistente Virtual por WhatsApp: registro y recordatorios",
+    status: "Funcionando",
+    stack: ["Python", "FastAPI", "WhatsApp Cloud API", "Gemini", "Supabase", "PostgreSQL"],
+    desc: "Asistente por WhatsApp sobre la API oficial de Meta, con número real. Registra a cada cliente con botones y listas interactivas (autorización de datos, documento, nombre y correo) y crea recordatorios en lenguaje natural que llegan a la hora exacta. Plataforma multinegocio: cada negocio tiene su número, su personalidad y sus módulos.",
+    accent: "#25d366",
+    icon: "bx bxl-whatsapp",
+    image: asistenteWaDashboardImg,
+    images: [asistenteWaDashboardImg, asistenteWaChatImg],
+    link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
     id: 0,
