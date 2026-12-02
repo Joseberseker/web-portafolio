@@ -1,5 +1,9 @@
 import grabadorIaImg from "../assets/grabador-ia-biblioteca.png";
 import ragFaqTelegramImg from "../assets/rag-faq-telegram-widget.png";
+import hcInicioImg from "../assets/autollenado-hc-1-inicio.png";
+import hcComoFuncionaImg from "../assets/autollenado-hc-2-como-funciona.png";
+import hcPrivacidadImg from "../assets/autollenado-hc-3-privacidad.png";
+import hcOtrosSistemasImg from "../assets/autollenado-hc-4-otros-sistemas.png";
 
 export const profile = {
   name: "Jose Ahumada",
@@ -14,7 +18,7 @@ export const profile = {
   phone: "+57 300 423 7458",
   stats: [
     { value: "1+", label: "Años con IA aplicada" },
-    { value: "2", label: "Proyectos publicados" },
+    { value: "3", label: "Proyectos publicados" },
     { value: "Telegram", label: "Canal inicial" },
   ],
   links: {
@@ -62,9 +66,30 @@ export const techTags = [
   "React",
 ];
 
+// category: "profesional" (para un cliente) o "personal"; Proyectos.jsx los agrupa así.
+export const projectCategories = [
+  { id: "profesional", label: "Profesionales", desc: "Productos hechos para clientes y en uso real." },
+  { id: "personal", label: "Personales", desc: "Proyectos propios para explorar ideas y tecnologías." },
+];
+
 export const projects = [
   {
+    id: 2,
+    category: "profesional",
+    name: "Auto-Llenado HC",
+    status: "En producción",
+    stack: ["Chrome Extension", "JavaScript", "Supabase", "PostgreSQL", "Deno", "Wompi"],
+    desc: "Extensión de Chrome por suscripción para médicos: llena la historia clínica a partir de una nota con etiquetas, 100% en el navegador. Login con Google, licencias con RLS y RPC en Supabase, pagos con Wompi vía webhook y mapa de campos servido desde el servidor.",
+    accent: "#2563eb",
+    icon: "bx bx-plus-medical",
+    image: hcInicioImg,
+    images: [hcInicioImg, hcComoFuncionaImg, hcPrivacidadImg, hcOtrosSistemasImg],
+    link: "https://hc-autofill.netlify.app",
+    linkLabel: "Ver sitio",
+  },
+  {
     id: 0,
+    category: "personal",
     name: "Grabador de Pantalla con IA",
     status: "Publicado",
     stack: ["JavaScript", "Chrome Extension", "WebCodecs", "Whisper"],
@@ -76,6 +101,7 @@ export const projects = [
   },
   {
     id: 1,
+    category: "personal",
     name: "Asistente FAQ con RAG (Telegram + Web)",
     status: "Publicado",
     stack: ["Python", "Ollama", "RAG", "Telegram Bot API", "Docker"],
