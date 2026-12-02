@@ -1,6 +1,7 @@
 import grabadorIaImg from "../assets/grabador-ia-biblioteca.png";
 import ragFaqTelegramImg from "../assets/rag-faq-telegram-widget.png";
-import asistenteWaChatImg from "../assets/asistente-whatsapp-recordatorios.jpeg";
+import asistenteWaRegistroImg from "../assets/asistente-whatsapp-registro.webp";
+import asistenteWaRecordatorioImg from "../assets/asistente-whatsapp-recordatorio.webp";
 import asistenteWaDashboardImg from "../assets/asistente-whatsapp-dashboard.png";
 import hcInicioImg from "../assets/autollenado-hc-1-inicio.png";
 import hcComoFuncionaImg from "../assets/autollenado-hc-2-como-funciona.png";
@@ -99,7 +100,7 @@ export const projects = [
     accent: "#25d366",
     icon: "bx bxl-whatsapp",
     image: asistenteWaDashboardImg,
-    images: [asistenteWaDashboardImg, asistenteWaChatImg],
+    images: [asistenteWaDashboardImg, asistenteWaRegistroImg, asistenteWaRecordatorioImg],
     link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
