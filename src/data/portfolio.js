@@ -9,6 +9,9 @@ import ragRetrasoImg from "../assets/rag-faq-telegram-retraso.webp";
 import asistenteWaRegistroImg from "../assets/asistente-whatsapp-registro.webp";
 import asistenteWaRecordatorioImg from "../assets/asistente-whatsapp-recordatorio.webp";
 import asistenteWaDashboardImg from "../assets/asistente-whatsapp-dashboard.png";
+import asistenteWaTraspasoDashImg from "../assets/asistente-whatsapp-traspaso-dashboard.png";
+import asistenteWaTraspaso1Img from "../assets/asistente-whatsapp-traspaso-1.webp";
+import asistenteWaTraspaso2Img from "../assets/asistente-whatsapp-traspaso-2.webp";
 import hcInicioImg from "../assets/autollenado-hc-1-inicio.png";
 import hcComoFuncionaImg from "../assets/autollenado-hc-2-como-funciona.png";
 import hcPrivacidadImg from "../assets/autollenado-hc-3-privacidad.png";
@@ -27,7 +30,7 @@ export const profile = {
   phone: "+57 300 423 7458",
   stats: [
     { value: "1+", label: "Años con IA aplicada" },
-    { value: "4", label: "Proyectos publicados" },
+    { value: "5", label: "Proyectos publicados" },
     { value: "Telegram", label: "Canal inicial" },
   ],
   links: {
@@ -95,6 +98,19 @@ export const projects = [
     images: [hcInicioImg, hcComoFuncionaImg, hcPrivacidadImg, hcOtrosSistemasImg],
     link: "https://hc-autofill.netlify.app",
     linkLabel: "Ver sitio",
+  },
+  {
+    id: 4,
+    category: "personal",
+    name: "Asistente Virtual por WhatsApp: atención híbrida (IA + asesor humano)",
+    status: "Funcionando",
+    stack: ["Python", "FastAPI", "WhatsApp Cloud API", "Gemini", "React", "PostgreSQL"],
+    desc: "Cuando el cliente pide un asesor o algo que el bot no resuelve, la IA pasa la conversación a una persona y deja de responder. El asesor contesta desde un panel web en el mismo chat de WhatsApp y luego se la devuelve al bot, respetando la ventana de 24 h de Meta. Probado con número real.",
+    accent: "#25d366",
+    icon: "bx bx-support",
+    image: asistenteWaTraspasoDashImg,
+    images: [asistenteWaTraspasoDashImg, asistenteWaTraspaso1Img, asistenteWaTraspaso2Img],
+    link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
     id: 3,
