@@ -25,10 +25,10 @@ import hcOtrosSistemasImg from "../assets/autollenado-hc-4-otros-sistemas.png";
 export const profile = {
   name: "Jose Ahumada",
   fullName: "Jose Luis Ahumada Navarro",
-  role: "Full Stack · Asistentes Virtuales · IA Conversacional",
+  role: "Full Stack · Asistentes de WhatsApp con IA",
   greet: "Hola, mi nombre es",
   blurb:
-    "Construyo asistentes virtuales de forma práctica: primero en Telegram, después en WhatsApp. Menos humo, más un bot que sí te ayude en el día a día.",
+    "Construyo asistentes de WhatsApp con IA para negocios: agendan citas, registran clientes, envían recordatorios y pasan la conversación a una persona cuando hace falta. Sobre la API oficial de Meta, probados con número real.",
   location: "Medellín, Colombia",
   available: true,
   email: "ingeniero.jose.ahumada@gmail.com",
@@ -36,7 +36,7 @@ export const profile = {
   stats: [
     { value: "1+", label: "Años con IA aplicada" },
     { value: "6", label: "Proyectos publicados" },
-    { value: "Telegram", label: "Canal inicial" },
+    { value: "WhatsApp", label: "API oficial de Meta" },
   ],
   links: {
     linkedin: "https://www.linkedin.com/in/jose-ahumada-navarro/",
@@ -72,15 +72,18 @@ export const techTags = [
   "NestJS",
   "TypeScript",
   "LangChain",
+  "WhatsApp Cloud API",
+  "Gemini",
   "RAG",
-  "Telegram Bot API",
-  "WhatsApp Business API",
+  "Supabase",
+  "Wompi",
   "Webhooks",
   "AWS",
   "Docker",
   "PostgreSQL",
   "Redis",
   "React",
+  "Telegram Bot API",
 ];
 
 // category: "profesional" (para un cliente) o "personal"; Proyectos.jsx los agrupa así.

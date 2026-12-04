@@ -15,9 +15,11 @@ export const AboutMe = () => {
             <p className="section-kicker">02 — Sobre mí</p>
             <h2>Qué estoy construyendo</h2>
             <p>
-              En el trabajo manejo WhatsApp, webhooks e IA conversacional. En lo
-              personal quiero mi propio asistente: primero Telegram, después
-              WhatsApp, sin complicarlo de más.
+              En el trabajo manejo WhatsApp, webhooks e IA conversacional. Por mi
+              cuenta construí una plataforma de asistentes de WhatsApp para varios
+              negocios: registro de clientes, recordatorios, agenda de citas y
+              atención híbrida con un asesor humano. Lo siguiente: una tienda con
+              pagos por Wompi.
             </p>
           </div>
           <ul className="tech-marquee" aria-label="Stack de tecnologías">
