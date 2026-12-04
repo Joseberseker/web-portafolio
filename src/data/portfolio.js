@@ -11,10 +11,10 @@ import asistenteWaRecordatorioImg from "../assets/asistente-whatsapp-recordatori
 import asistenteWaDashboardImg from "../assets/asistente-whatsapp-dashboard.png";
 import asistenteWaTraspasoDashImg from "../assets/asistente-whatsapp-traspaso-dashboard.png";
 import asistenteWaBarberiaPortadaImg from "../assets/asistente-whatsapp-barberia-portada.png";
-import asistenteWaBarberia1Img from "../assets/asistente-whatsapp-barberia-1.webp";
+import asistenteWaBarberia1Img from "../assets/asistente-whatsapp-barberia-1.jpg";
 import asistenteWaBarberia2Img from "../assets/asistente-whatsapp-barberia-2.png";
-import asistenteWaBarberia3Img from "../assets/asistente-whatsapp-barberia-3.png";
-import asistenteWaBarberia4Img from "../assets/asistente-whatsapp-barberia-4.png";
+import asistenteWaBarberia3Img from "../assets/asistente-whatsapp-barberia-3.webp";
+import asistenteWaBarberia4Img from "../assets/asistente-whatsapp-barberia-4.webp";
 import asistenteWaTraspaso1Img from "../assets/asistente-whatsapp-traspaso-1.webp";
 import asistenteWaTraspaso2Img from "../assets/asistente-whatsapp-traspaso-2.webp";
 import hcInicioImg from "../assets/autollenado-hc-1-inicio.png";
@@ -115,6 +115,7 @@ export const projects = [
     icon: "bx bx-cut",
     image: asistenteWaBarberiaPortadaImg,
     images: [asistenteWaBarberiaPortadaImg, asistenteWaBarberia1Img, asistenteWaBarberia2Img, asistenteWaBarberia3Img, asistenteWaBarberia4Img],
+    video: "dWz-LcqPYKk", // id de YouTube: se muestra después de la última captura
     link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
