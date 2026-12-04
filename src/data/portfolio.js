@@ -10,6 +10,11 @@ import asistenteWaRegistroImg from "../assets/asistente-whatsapp-registro.webp";
 import asistenteWaRecordatorioImg from "../assets/asistente-whatsapp-recordatorio.webp";
 import asistenteWaDashboardImg from "../assets/asistente-whatsapp-dashboard.png";
 import asistenteWaTraspasoDashImg from "../assets/asistente-whatsapp-traspaso-dashboard.png";
+import asistenteWaBarberiaPortadaImg from "../assets/asistente-whatsapp-barberia-portada.png";
+import asistenteWaBarberia1Img from "../assets/asistente-whatsapp-barberia-1.webp";
+import asistenteWaBarberia2Img from "../assets/asistente-whatsapp-barberia-2.png";
+import asistenteWaBarberia3Img from "../assets/asistente-whatsapp-barberia-3.png";
+import asistenteWaBarberia4Img from "../assets/asistente-whatsapp-barberia-4.png";
 import asistenteWaTraspaso1Img from "../assets/asistente-whatsapp-traspaso-1.webp";
 import asistenteWaTraspaso2Img from "../assets/asistente-whatsapp-traspaso-2.webp";
 import hcInicioImg from "../assets/autollenado-hc-1-inicio.png";
@@ -30,7 +35,7 @@ export const profile = {
   phone: "+57 300 423 7458",
   stats: [
     { value: "1+", label: "Años con IA aplicada" },
-    { value: "5", label: "Proyectos publicados" },
+    { value: "6", label: "Proyectos publicados" },
     { value: "Telegram", label: "Canal inicial" },
   ],
   links: {
@@ -98,6 +103,19 @@ export const projects = [
     images: [hcInicioImg, hcComoFuncionaImg, hcPrivacidadImg, hcOtrosSistemasImg],
     link: "https://hc-autofill.netlify.app",
     linkLabel: "Ver sitio",
+  },
+  {
+    id: 5,
+    category: "personal",
+    name: "Asistente Virtual por WhatsApp: agenda de citas para una barbería",
+    status: "Funcionando",
+    stack: ["Python", "FastAPI", "WhatsApp Cloud API", "Gemini", "PostgreSQL"],
+    desc: "El cliente agenda su cita tocando opciones: sede, servicio con precio, día y hora libre por barbero, con botones y listas nativas de WhatsApp. La disponibilidad se calcula en código, la base impide dobles reservas y cada cita envía recordatorios 24 h y 1 h antes. Corre sobre la misma plataforma multinegocio, en otro número.",
+    accent: "#25d366",
+    icon: "bx bx-cut",
+    image: asistenteWaBarberiaPortadaImg,
+    images: [asistenteWaBarberiaPortadaImg, asistenteWaBarberia1Img, asistenteWaBarberia2Img, asistenteWaBarberia3Img, asistenteWaBarberia4Img],
+    link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
     id: 4,
