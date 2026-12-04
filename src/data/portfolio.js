@@ -129,6 +129,7 @@ export const projects = [
     icon: "bx bx-support",
     image: asistenteWaTraspasoDashImg,
     images: [asistenteWaTraspasoDashImg, asistenteWaTraspaso1Img, asistenteWaTraspaso2Img],
+    video: "hGasUR9B_LQ",
     link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
