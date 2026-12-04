@@ -15,7 +15,7 @@ export const AboutMe = () => {
             <p className="section-kicker">02 — Sobre mí</p>
             <h2>Qué estoy construyendo</h2>
             <p>
-              En el trabajo manejo WhatsApp, webhooks e IA conversacional. Por mi
+              En mi último trabajo manejé WhatsApp, webhooks e IA conversacional. Por mi
               cuenta construí una plataforma de asistentes de WhatsApp para varios
               negocios: registro de clientes, recordatorios, agenda de citas y
               atención híbrida con un asesor humano. Lo siguiente: una tienda con
