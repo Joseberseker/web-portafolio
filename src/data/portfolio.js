@@ -142,6 +142,7 @@ export const projects = [
     icon: "bx bxl-whatsapp",
     image: asistenteWaDashboardImg,
     images: [asistenteWaDashboardImg, asistenteWaRegistroImg, asistenteWaRecordatorioImg],
+    video: "MnlCXd3MUSQ",
     link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
@@ -168,6 +169,7 @@ export const projects = [
     icon: "bx bxl-telegram",
     image: ragEnviosImg,
     images: [ragEnviosImg, ragDevolucionesImg, ragRetrasoImg, ragFaqTelegramImg],
+    video: "ZvT97UK4b9k",
     link: "https://github.com/Joseberseker/rag-faq-telegram",
   },
 ];
