@@ -185,7 +185,7 @@ export const experience = [
     position: "Desarrollador FullStack",
     company: "Capital Pocket (Pocki)",
     desc: "Flujos inteligentes en WhatsApp (Flows) para recargas, pagos y servicios; soluciones LLM/RAG; NestJS + webhooks; infraestructura AWS (ECS, RDS, S3) y dashboards operativos.",
-    cycle: "Oct 2025 — Presente",
+    cycle: "Oct 2025 — Oct 2026",
     meta: "Medellín · Remoto/Presencial",
   },
   {
