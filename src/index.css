@@ -1031,7 +1031,7 @@ body {
 }
 
 .container--narrow {
-  width: min(640px, 100%) !important;
+  width: min(640px, calc(100% - 2rem)) !important;
   max-width: 640px;
   margin-inline: auto;
 }
