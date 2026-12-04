@@ -3,9 +3,11 @@ import { motion } from "framer-motion";
 
 export const ProjectCard = ({ project, index }) => {
   const shots = project.images ?? (project.image ? [project.image] : []);
-  // El video va como último slide; su miniatura es la de YouTube.
-  const images = project.video ? [...shots, `https://i.ytimg.com/vi/${project.video}/hqdefault.jpg`] : shots;
-  const isVideo = (i) => project.video && i === shots.length;
+  // Los videos van después de las capturas; su miniatura es la de YouTube.
+  const videos = (project.videos ?? []).map((v) => (typeof v === "string" ? { id: v } : v));
+  const images = [...shots, ...videos.map((v) => `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`)];
+  const videoAt = (i) => videos[i - shots.length];
+  const isVideo = (i) => i >= shots.length;
   const [current, setCurrent] = useState(0);
   const [open, setOpen] = useState(false);
   const dialog = useRef(null);
@@ -78,8 +80,9 @@ export const ProjectCard = ({ project, index }) => {
             // Solo se monta con el diálogo abierto, así el video se detiene al cerrar.
             open && (
               <iframe
-                className="lightbox__video"
-                src={`https://www.youtube-nocookie.com/embed/${project.video}?autoplay=1&rel=0`}
+                key={videoAt(current).id}
+                className={`lightbox__video${videoAt(current).horizontal ? " lightbox__video--horizontal" : ""}`}
+                src={`https://www.youtube-nocookie.com/embed/${videoAt(current).id}?autoplay=1&rel=0`}
                 title={`Video de la demo de ${project.name}`}
                 allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
                 allowFullScreen

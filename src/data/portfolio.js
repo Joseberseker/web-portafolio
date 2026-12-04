@@ -115,7 +115,8 @@ export const projects = [
     icon: "bx bx-cut",
     image: asistenteWaBarberiaPortadaImg,
     images: [asistenteWaBarberiaPortadaImg, asistenteWaBarberia1Img, asistenteWaBarberia2Img, asistenteWaBarberia3Img, asistenteWaBarberia4Img],
-    video: "dWz-LcqPYKk", // id de YouTube: se muestra después de la última captura
+    // ids de YouTube (Shorts verticales por defecto): van después de la última captura
+    videos: ["dWz-LcqPYKk"],
     link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
@@ -129,7 +130,7 @@ export const projects = [
     icon: "bx bx-support",
     image: asistenteWaTraspasoDashImg,
     images: [asistenteWaTraspasoDashImg, asistenteWaTraspaso1Img, asistenteWaTraspaso2Img],
-    video: "hGasUR9B_LQ",
+    videos: ["hGasUR9B_LQ", { id: "3B5ESAFRhuQ", horizontal: true }],
     link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
@@ -143,7 +144,7 @@ export const projects = [
     icon: "bx bxl-whatsapp",
     image: asistenteWaDashboardImg,
     images: [asistenteWaDashboardImg, asistenteWaRegistroImg, asistenteWaRecordatorioImg],
-    video: "MnlCXd3MUSQ",
+    videos: ["MnlCXd3MUSQ"],
     link: "https://github.com/Joseberseker/whatsapp-asistente-ia",
   },
   {
@@ -170,7 +171,7 @@ export const projects = [
     icon: "bx bxl-telegram",
     image: ragEnviosImg,
     images: [ragEnviosImg, ragDevolucionesImg, ragRetrasoImg, ragFaqTelegramImg],
-    video: "ZvT97UK4b9k",
+    videos: ["ZvT97UK4b9k"],
     link: "https://github.com/Joseberseker/rag-faq-telegram",
   },
 ];
