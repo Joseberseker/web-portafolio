@@ -1132,3 +1132,25 @@ body {
   max-height: 100%;
   aspect-ratio: 16 / 9;
 }
+
+/* Hero: dos capturas de WhatsApp como teléfonos superpuestos */
+.hero-phones {
+  position: relative;
+  z-index: 1;
+  width: min(88%, 26rem);
+  aspect-ratio: 26 / 33;
+  animation: float-y 4.8s ease-in-out infinite;
+}
+.hero-phones img {
+  position: absolute;
+  width: 54%;
+  height: auto;
+  border-radius: 1.6rem;
+  border: 3px solid #1f3a2f;
+  box-shadow: 0 18px 40px rgba(2, 8, 20, 0.55);
+}
+.hero-phones__back { left: 0; top: 0; transform: rotate(-6deg); opacity: 0.85; }
+.hero-phones__front { right: 0; bottom: 0; transform: rotate(4deg); }
+@media (prefers-reduced-motion: reduce) {
+  .hero-phones { animation: none; }
+}

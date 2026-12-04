@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import aiHeroBg from "../../../assets/ai-hero-bg.png";
-import heroAssistant from "../../../assets/hero-assistant-hub.png";
+import heroHoras from "../../../assets/asistente-whatsapp-barberia-2.png";
+import heroCita from "../../../assets/asistente-whatsapp-barberia-3.webp";
 import hojaDeVida from "../../../assets/Jose_Ahumada_CV.pdf";
 import { profile } from "../../../data/portfolio";
 
@@ -132,12 +133,19 @@ export const Hero = () => {
             transition={{ duration: 0.7, delay: 0.28 }}
           >
             <div className="hero-float__glow" />
-            <img
-              className="hero-float__img"
-              src={heroAssistant}
-              alt="Asistente virtual con chat e integraciones"
-            />
-            <p className="hero-float__caption">Asistente virtual · Chat IA</p>
+            <div className="hero-phones">
+              <img
+                className="hero-phones__back"
+                src={heroHoras}
+                alt="Lista de WhatsApp con las horas libres de cada barbero"
+              />
+              <img
+                className="hero-phones__front"
+                src={heroCita}
+                alt="El asistente confirma la cita con fecha, hora, barbero, sede y precio"
+              />
+            </div>
+            <p className="hero-float__caption">Agenda de citas por WhatsApp · demo real</p>
           </motion.div>
         </div>
       </div>
