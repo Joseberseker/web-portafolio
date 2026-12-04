@@ -54,8 +54,8 @@ export const Contact = () => {
           </p>
           <h2 style={{ textAlign: "center" }}>Hablemos</h2>
           <p style={{ marginInline: "auto", textAlign: "center" }}>
-            ¿Asistente virtual, automatizar WhatsApp/Telegram o una vacante?
-            Escríbeme.
+            ¿Un asistente de WhatsApp para tu negocio, automatizar procesos o
+            una vacante? Escríbeme.
           </p>
         </motion.div>
 
